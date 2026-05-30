@@ -1,0 +1,150 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins",sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+
+  background:linear-gradient(
+    135deg,
+    #0f4c75,
+    #3282b8,
+    #00b4d8
+  );
+}
+
+/* Main Card */
+.container{
+  width:100%;
+  max-width:450px;
+
+  background:rgba(255,255,255,0.12);
+  backdrop-filter:blur(15px);
+
+  border:1px solid rgba(255,255,255,0.2);
+  border-radius:30px;
+
+  padding:35px 25px;
+
+  text-align:center;
+  color:white;
+
+  box-shadow:
+  0 15px 35px rgba(0,0,0,0.25);
+}
+
+/* Heading */
+#head{
+  font-size:2rem;
+  margin-bottom:15px;
+  font-weight:700;
+}
+
+/* Description */
+.container p{
+  font-size:1rem;
+  line-height:1.7;
+  margin-bottom:20px;
+}
+
+/* Input */
+input{
+  width:100%;
+  padding:14px;
+
+  border:none;
+  outline:none;
+
+  border-radius:30px;
+
+  font-size:16px;
+  text-align:center;
+
+  background:rgba(255,255,255,0.95);
+  color:#333;
+
+  margin-bottom:18px;
+}
+
+/* Button */
+button{
+  border:none;
+  cursor:pointer;
+
+  padding:14px 30px;
+  border-radius:30px;
+
+  font-size:16px;
+  font-weight:600;
+
+  color:white;
+
+  background:linear-gradient(
+    135deg,
+    #ff6b6b,
+    #ff9f43
+  );
+
+  transition:.3s;
+}
+
+button:hover{
+  transform:translateY(-3px);
+  box-shadow:0 8px 20px rgba(255,159,67,.4);
+}
+
+/* Result */
+#result{
+  margin-top:20px;
+  font-size:17px;
+  font-weight:500;
+  word-wrap:break-word;
+}
+
+/* Tablet */
+@media(max-width:768px){
+
+  .container{
+    max-width:400px;
+  }
+
+  #head{
+    font-size:1.8rem;
+  }
+}
+
+/* Mobile */
+@media(max-width:480px){
+
+  .container{
+    padding:25px 18px;
+  }
+
+  #head{
+    font-size:1.5rem;
+  }
+
+  .container p{
+    font-size:.9rem;
+  }
+
+  input{
+    font-size:14px;
+  }
+
+  button{
+    width:100%;
+    font-size:14px;
+  }
+
+  #result{
+    font-size:15px;
+  }
+}
